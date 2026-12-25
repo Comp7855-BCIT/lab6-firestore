@@ -2,12 +2,12 @@
 
 _Printable worksheet: `Lab-06-Firestore.docx`._
 
-> **Note on the starter app:** in the 2026 offering, this activity used the
-> Lab 5 Flask login/profile app as its starting point and asked students to
-> replace the in-memory `profiles` dictionary with Firestore. The 2026 starter
-> repository is archived; for 2027 use your team's Lab 5 repo or the instructor's
-> current starter. The Markdown lab guide below is the canonical task
-> description.
+> **Note on the starter app:** this repository includes a **working in-memory
+> Flask login/profile app** (`app.py`, `requirements.txt`, `templates/`) based
+> on Lab 5. Run `python app.py` and log in with `student` / `secret`. Your job
+> in Lab 6 is to replace the in-memory `profiles` dictionary with Firestore.
+> The 2026 classroom starter repository is archived; the Markdown guide below
+> is the canonical task description.
 
 ## Overview
 
